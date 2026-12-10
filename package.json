@@ -55,18 +55,18 @@
   "dependencies": {
     "@entrolytics/shared": "^3.2.2",
     "@entrolytics/trpc-client": "^4.0.2",
-    "@tanstack/react-query": "^5.108.4",
-    "@trpc/client": "^11.32.2",
-    "@trpc/react-query": "^11.32.2"
+    "@tanstack/react-query": "^5.108.7",
+    "@trpc/client": "^11.36.9",
+    "@trpc/react-query": "^11.36.9"
   },
   "devDependencies": {
     "@types/react": "^19.3.3",
     "@types/react-dom": "^19.3.0",
-    "oxfmt": "^0.80.0",
-    "oxlint": "^1.95.0",
+    "oxfmt": "^0.82.0",
+    "oxlint": "^1.97.0",
     "react": "latest",
     "react-dom": "latest",
-    "tsdown": "^0.23.7",
+    "tsdown": "^0.23.10",
     "typescript": "next"
   },
   "peerDependencies": {
@@ -84,5 +84,5 @@
   "engines": {
     "node": ">=24.22.3"
   },
-  "packageManager": "pnpm@12.24.0"
+  "packageManager": "pnpm@12.29.0"
 }
